@@ -89,8 +89,8 @@ h1 { margin: 0; font: 600 36px/1.1 var(--font-display); }
     <span class="word">DRAFTORA</span>
     <h1>Yol haritası</h1>
     <p class="lede">Her sürümde ne geldi, sırada ne var. Sürümler küçük: her birinde iki üç değişiklik. Yeni sürüm çıkınca Draftora kendini bir sonraki açılışta günceller.</p>
-    <span class="caption">Şu an yayında: 0.4.10 · Son güncelleme: 21 Kasım 2026</span>
-    <span class="jump"></span>
+    <span class="caption">Şu an yayında: 0.4.10 · Son güncelleme: 6 Aralık 2026</span>
+    <span class="jump"><a href="#v0.4.11">Sırada: 0.4.11 · Draft önerileri ve Arena düzeltmeleri ↓</a></span>
   </div>
   <section class="list" aria-label="Sürümler">
       <article class="ver is-released" id="v0.1.0">
@@ -510,6 +510,28 @@ h1 { margin: 0; font: 600 36px/1.1 var(--font-display); }
           <li>&quot;Serdaar öyle vurma aaah aaah&quot; Draftora'nın yeni sert sesiyle gelir: boğuk, hırıltılı, 40-45 yaşlarında bir erkek sesi; tarife göre tasarlandı, kimsenin kopyası değil. <span class="ask">oyuncu isteği</span></li>
           <li>&quot;Arda reis&quot; artık doğru okunur: &quot;Arda reyissss&quot;. <span class="ask">oyuncu isteği</span></li>
           <li>Oyunda söz'ün ses düzeyi varsayılan olarak biraz daha kısık: %80 yerine %60. Ses düzeyi %80'de duruyorsa güncellemeyle kendiliğinden %60 olur; başka bir değere ayarladıysan dokunulmaz. <span class="ask">oyuncu isteği</span></li>
+        </ul>
+      </article>
+      <article class="ver is-next" id="v0.4.11">
+        <header>
+          <span class="tag">Sırada</span>
+          <h2><span class="num">0.4.11</span> Draft önerileri ve Arena düzeltmeleri</h2>
+        </header>
+        <ul>
+          <li>Kendi havuzun artık listeyi dondurmaz: bir elde en fazla iki havuz şampiyonu öne çıkar, rakip ve takım uyumu en baştan tam sayılır. Senin verinle altı draftta 7 yerine 10 farklı şampiyon geldi; &quot;havuzunda&quot; işareti yerinde durur. <span class="ask">oyuncu isteği</span></li>
+          <li>Eşya sırası, gerçekten alındığı sırayla: 10. dakikaya kadar çoğu oyuncunun aldığı her parça dönüşlerde görünür (Taric'te Gözyaşı artık var: Dünya Atlası, sonra Tanrıça'nın Gözyaşı + Çizme + Büyüsavar Pelerin, sonra Dokuma Zırh + Yakut Kristal + Alazcevher, 13. dakika civarı Demir Solari'nin Broşu). İstemciye yazılan eşya setinde de dönüşlerin tüm parçaları sırayla. <span class="ask">oyuncu isteği</span></li>
+          <li>Sihirdar büyüleri rakip takıma göre: sersemletme ve kilitleme çoksa Arındır, suikastçı varsa Bitkinlik, can basan varsa Tutuştur öne gelir; yanında oranı, maç sayısı ve nedeni (&quot;Leona seni sersemletip kilitliyor: Arındır ile kurtul&quot;). Arındır kancanın çekişini kaldırmaz, o yüzden tek başına kanca için önerilmez. Bir çifte tıklayınca istemciye o çift aktarılır. <span class="ask">oyuncu isteği</span></li>
+          <li>League of Graphs kaldırıldı: site her bakışta bot doğrulamasıyla cevap veriyordu. Maç sonu kartı yerine son dereceli maçlarında en çok oynadığın üç şampiyonu (maç ve galibiyet) gösterir; veri senin kendi maçlarından, yeni bir şey okunmaz. Riot ID'n artık hiç okunmaz. <span class="ask">oyuncu isteği</span></li>
+          <li>Arena listesinde ilk üç oranı artık görünmez, alınma payı ve maç sayısı kalır (Riot'un kuralı Arena eşyalarında kazanma oranı göstermeyi yasaklıyor; sıralama yine onu da tartar). Sayılar kaynağıyla karşılaştırıldı; Shyvana'da Savaş Beyinin Kanzırhı gibi Arena numaralı mağaza eşyaları listeden düşüyordu, düzeltildi. <span class="ask">oyuncu isteği</span></li>
+        </ul>
+      </article>
+      <article class="ver is-planned" id="v0.4.12">
+        <header>
+          <span class="tag">Planlandı</span>
+          <h2><span class="num">0.4.12</span> Arena seçim kartlarında Draftora'nın işareti</h2>
+        </header>
+        <ul>
+          <li>Arena'da oyun sana üç güçlendirme ya da prizmatik eşya sunduğunda, Draftora'nın şampiyonun için önerdiklerinden biri varsa o kartın sağ üst köşesinde küçük bir işaret ve Draftora'nın listesindeki sırası (1, 2, 3 …). Oyunun ekranı yalnız görüntü olarak okunur; oyunun belleğine dokunulmaz, hiçbir şey seçilmez ya da tıklanmaz. TAB listesi aynı kalır. <span class="ask">oyuncu isteği</span></li>
         </ul>
       </article>
       <article class="ver is-later" id="v0.5.x">
